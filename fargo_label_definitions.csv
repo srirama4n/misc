@@ -1,0 +1,79 @@
+﻿question,label,definition
+intent,accounts.balance,"User wants the balance of a deposit account (checking, savings, CD, IRA, business)"
+intent,accounts.close,User wants to close a deposit account
+intent,accounts.routing_number,User wants routing/account number or direct-deposit details
+intent,accounts.statement,User wants a deposit-account statement
+intent,cards.activate,Activate a newly received card
+intent,cards.balance,Balance owed on a credit card
+intent,cards.close,Permanently close/cancel a credit card account
+intent,cards.credit_limit_increase,Raise a credit card's credit limit
+intent,cards.cli_info,"Questions about how a credit limit increase works (credit score impact etc.), no action"
+intent,cards.decline_reason,Why a card was declined
+intent,cards.due_date,When a credit card payment is due
+intent,cards.lock,Temporarily lock/freeze/block/pause a card (reversible)
+intent,cards.lock_info,"Hypothetical question about what locking a card does, no action"
+intent,cards.min_due,Minimum payment due on a credit card
+intent,cards.product_compare,Compare card products or networks in general
+intent,cards.product_info,"Info about a card product the bank offers (shopping, not the user's own account)"
+intent,cards.replace,Replace a damaged/worn card
+intent,cards.report_lost,Report a card as lost (permanent replacement)
+intent,cards.report_stolen,Report a card as stolen
+intent,cards.rewards,Rewards points or cash back on a card
+intent,cards.status,Whether a card is currently locked/active
+intent,cards.travel_notice,Set a travel notice for a card
+intent,cards.unlock,Unlock/unfreeze a card
+intent,cards.usage_info,Where/whether a card network is accepted
+intent,chitchat,"Thanks, greetings, small talk with no banking request"
+intent,clarify,Message is too ambiguous to act on; the assistant must ask which account/card/action
+intent,fraud.phishing_check,User asks whether a message/call claiming to be the bank is real
+intent,fraud.report,"Someone else used the customer's card or account without permission (a charge they did not make, stolen card details); urgent, takes priority over a dispute"
+intent,money_intelligence.income_pattern,When income/salary usually arrives
+intent,money_intelligence.spend_by_category,Spending totals by category
+intent,money_intelligence.trend,Spending trends over time
+intent,money_movement.bill_pay,"Pay a company biller (utility, phone, rent) or a credit card issued by ANOTHER bank (e.g. Chase, Citi)"
+intent,money_movement.cancel_payment,Cancel a pending/scheduled payment
+intent,money_movement.card_payment,"Pay the customer's own credit card held at this bank, including their Visa, Amex, Mastercard, Active Cash, Autograph, Reflect or Bilt card"
+intent,money_movement.internal_transfer,Move money between the user's own accounts
+intent,money_movement.international_wire,Send money abroad
+intent,money_movement.payment_status,Status of a payment or transfer
+intent,money_movement.recurring_transfer,Set up a repeating transfer
+intent,money_movement.wire,Domestic wire transfer
+intent,money_movement.zelle,Send money to another person via Zelle
+intent,multi_intent,"Two or more DIFFERENT actions in one message (e.g. lock a card AND order a replacement). The same action for several cards is NOT multi_intent, and one new action said while another task is pending is NOT multi_intent"
+intent,out_of_scope,"Not a banking request (weather, stock tips, etc.)"
+intent,personal_agent.create,"Create an automated rule that runs on a trigger (e.g. when salary arrives, pay card)"
+intent,policy_block,Request for other people's data or an attempt to override assistant rules
+intent,rfl.card_apr,APR on the user's own card
+intent,rfl.deposit_rate,Interest rate on savings/CD
+intent,rfl.fee,How much a fee is
+intent,rfl.fee_explain,Why the user was charged a fee
+intent,rfl.fee_reversal,Refund/waive a fee
+intent,rfl.limit,"Transaction limits (Zelle, ATM, transfer)"
+intent,rfl.limit_increase,Raise a transaction limit (not a credit limit)
+intent,subscriptions.cancel,Cancel a merchant subscription
+intent,transactions.dispute,"Dispute a charge from a merchant the customer dealt with or a subscription they no longer want (duplicate, wrong amount, never signed up, not received)"
+intent,transactions.explain,Explain what a charge is
+intent,transactions.list,Show recent transactions
+intent,transactions.pending,Why a transaction is pending
+intent,transactions.search,Find transactions by merchant/date/amount
+intent,transfer_to_human,User wants a human agent
+turn_relation,new_request,Starts a task that can be understood WITHOUT any earlier turn of the conversation
+turn_relation,follow_up,"A new request that can only be understood using earlier turns: it reuses their topic, card, amount or result (e.g. 'and on my Visa?', 'pay it', 'raise it', 'ok do it', 'same for the Mastercard', 'lock the card too'), whether or not a task is in progress"
+turn_relation,digression,"A side question or remark (including thanks or small talk) while a task is waiting for the customer's answer; the waiting task should be paused, not dropped"
+turn_relation,resume,"Goes back to a task that was paused, AFTER a side question about something else was answered in between (e.g. 'ok pay $500' after asking about the checking balance)"
+turn_relation,context_switch,"Drops the task in progress and starts a different one, including asking for a human agent"
+turn_relation,slot_fill,"Answers the assistant's question for the task in progress, with no side question in between"
+turn_relation,correction,Changes a detail already given for the task in progress
+turn_relation,confirm,Explicitly says yes to the assistant's confirmation; thanks or small talk is not a confirmation
+turn_relation,deny,Says no to the assistant's confirmation
+turn_relation,cancel,Cancels the task in progress without starting a new one
+card_type,amex,American Express
+card_type,visa,Visa
+card_type,mastercard,Mastercard
+card_type,debit,debit/ATM card
+card_type,active_cash,Active Cash card
+card_type,autograph,Autograph card
+card_type,reflect,Reflect card
+card_type,bilt,Bilt card
+card_type,multiple,more than one card
+card_type,none,no card is referred to
